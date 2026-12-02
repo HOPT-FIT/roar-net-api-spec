@@ -69,6 +69,14 @@ Furthermore, it considers the following main algorithmic approaches:
   - These algorithms typically do not provide a guarantee on the quality
     of the solution found but are usually able to find good
     approximations in a reasonable amount of time.
+- **Generation constructive hyper-heuristics**: constructive search is
+  can be complemented by automatically synthesized heuristics that are
+  used to select among available construction steps based on problem and
+  solution state features.
+  - Examples of algorithms include Genetic Programming, grammatical
+  evolution, and large language model driven approaches.
+  - These methods typically do not provide optimality guarantees and
+    require an offline training or evolution phase.
 
 Extensions to multiple objectives, uncertainty settings, and support for
 further algorithms are currently under discussion on the [Github
